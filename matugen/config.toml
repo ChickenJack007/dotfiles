@@ -1,0 +1,72 @@
+[config.wallpaper]
+command = "awww"
+arguments = ["img", "--transition-type", "center"]
+set = true
+
+[templates.kitty]
+input_path = './templates/matugen-kitty.conf'
+output_path = '~/.config/kitty/themes/colors.conf'
+post_hook = "kitty +kitten themes --reload-in=all colors"
+
+[templates.btop]
+input_path = './templates/matugen-btop.theme'
+output_path = '~/.config/btop/themes/matugen.theme'
+post_hook = 'pkill -USR2 btop || true'
+
+[templates.cava]
+input_path = './templates/matugen-cava.ini'
+output_path = '~/.config/cava/themes/colors'
+post_hook = 'pkill -USR1 cava'
+
+[templates.yazi]
+input_path = './templates/matugen-yazi.toml'
+output_path = '~/.config/yazi/theme.toml'
+
+[templates.neovim]
+input_path = './templates/matugen-nvim.lua'
+output_path = '~/.config/nvim/nvim-colors.json'
+post_hook = 'pkill -SIGUSR1 nvim'
+
+[templates.hyprland]
+input_path = './templates/matugen-hypr.lua'
+output_path = '~/.config/hypr/colors.lua'
+post_hook = 'hyprctl reload'
+
+[templates.quickshell]
+input_path = './templates/matugen-quickshell.json'
+output_path = '~/.config/quickshell/config.json'
+
+[templates.gtk3]
+input_path = './templates/matugen-gtk.css'
+output_path = '~/.config/gtk-3.0/colors.css'
+post_hook = 'gsettings set org.gnome.desktop.interface gtk-theme ""; gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-{{mode}}'
+
+[templates.gtk4]
+input_path = './templates/matugen-gtk.css'
+output_path = '~/.config/gtk-4.0/colors.css'
+post_hook = '~/.config/matugen/scripts/gtk-themes-reload.sh'
+
+[templates.zen-userchrome]
+input_path = './templates/matugen-zen-userchrome.css'
+output_path = '~/.zen/04y9lj92.Default (release)/chrome/userChrome.css'
+
+[templates.zen-usercontent]
+input_path = './templates/matugen-zen-userchrome.css'
+output_path = '~/.zen/04y9lj92.Default (release)/chrome/userContent.css'
+
+[templates.vesktop]
+input_path = './templates/matugen-vesktop.css'
+output_path = '~/.config/vesktop/themes/system24.css'
+
+[templates.qt5ct]
+input_path = './templates/matugen-qt.conf'
+output_path = '~/.config/qt5ct/colors/matugen.conf'
+
+[templates.qt6ct]
+input_path = './templates/matugen-qt.conf'
+output_path = '~/.config/qt6ct/colors/matugen.conf'
+
+[templates.pywalfox]
+input_path = './templates/matugen-pywalfox.json'
+output_path = '~/.cache/wal/colors.json'
+post_hook = 'pywalfox update'
