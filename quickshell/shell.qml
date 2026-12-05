@@ -6,7 +6,9 @@ import "./bar"
 import "./scripts/"
 
 Scope {
+    Colors { id: colors }
     Bar {}
     Osd {}
     AppLauncher {}
+    Notification {}
 }

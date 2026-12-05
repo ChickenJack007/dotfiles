@@ -3,6 +3,8 @@
 -----------------------
 
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
+--require("colors")
+local colors = require("colors")
 hl.config({
     general = {
         gaps_in  = 3,
@@ -11,8 +13,10 @@ hl.config({
         border_size = 1,
 
         col = {
-            active_border   = { colors = {"rgba(89b4faee)", "rgba(89b4faee)"}, angle = 45 },
-            inactive_border = "rgba(59595900)",
+            --active_border   = { colors = {"rgba(89b4faee)", "rgba(89b4faee)"}, angle = 45 },
+	    --active_border = "0xff948f99", --outline,
+	    active_border = colors.primary,
+            inactive_border = "rgba(00000000)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -30,8 +34,8 @@ hl.config({
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
-        --inactive_opacity = 0.93,
-        inactive_opacity = 0.95,
+        --inactive_opacity = 0.95,
+        inactive_opacity = 1.0,
 
         shadow = {
             enabled      = false,

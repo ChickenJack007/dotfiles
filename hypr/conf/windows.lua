@@ -67,7 +67,7 @@ hl.layer_rule({
 
 hl.layer_rule({
   name = "blur",
-  match = { namespace = "rofi|waybar|swaync-control-center|swaync-notification-window|logout_dialog|quickshell|qs-launcher", },
+  match = { namespace = "rofi|waybar|swaync-control-center|swaync-notification-window|logout_dialog|quickshell|qs-launcher|qs-notification|qs-notification-center", },
   blur = true,
   ignore_alpha = 0.2,
 

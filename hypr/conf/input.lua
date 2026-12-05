@@ -4,10 +4,11 @@
 
 hl.config({
     input = {
-        kb_layout  = "us",
+        kb_layout  = "us,latam",
         kb_variant = "",
         kb_model   = "",
-        kb_options = "",
+        --kb_options = "grp:alt_shift_toggle",
+        kb_options = "grp:shift_caps_toggle",
         kb_rules   = "",
 
         follow_mouse = 1,
@@ -16,7 +17,8 @@ hl.config({
 
         touchpad = {
             natural_scroll = true,
-	    disable_while_typing = false
+	    disable_while_typing = false,
+	    scroll_factor = 0.4
         },
     },
 })

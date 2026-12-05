@@ -1,6 +1,6 @@
 local terminal    = "kitty"
---local fileManager = "thunar"
-local fileManager = "dolphin"
+local fileManager = "thunar"
+--local fileManager = "dolphin"
 --local menu        = "rofi -show drun"
 local menu        = "qs ipc call launcher toggle"
 local browser     = "zen-browser"
@@ -24,7 +24,8 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. "+ SHIFT + I", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. "+ ALT + L", hl.dsp.exec_cmd("wlogout"))
 hl.bind(mainMod .. "+ R", hl.dsp.exec_cmd("/home/chess/.config/waybar/scrips/launch.sh"))
-hl.bind("ALT + N", hl.dsp.exec_cmd("swaync-client -t"))
+--hl.bind("ALT + N", hl.dsp.exec_cmd("swaync-client -t"))
+hl.bind("ALT + N", hl.dsp.exec_cmd("qs ipc call notifications toggle"))
 hl.bind("ALT + B", hl.dsp.exec_cmd("/home/chess/.config/hypr/scripts/bluetooth.sh"))
 hl.bind("ALT + Z", hl.dsp.exec_cmd(browser))
 hl.bind("ALT + T", hl.dsp.exec_cmd("thunderbird"))
@@ -40,6 +41,9 @@ hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m window --raw | satty --filename -"
 hl.bind("SHIFT + PRINT", hl.dsp.exec_cmd("hyprshot -m region --raw | satty --filename -"))
 hl.bind("ALT + SHIFT + P", hl.dsp.exec_cmd("hyprshot -m window --raw | satty --filename -"))
 hl.bind("ALT + P", hl.dsp.exec_cmd("hyprshot -m region --raw | satty --filename -"))
+
+--Keyboard
+hl.bind("ALT + K", hl.dsp.exec_cmd("hyprctl switchxkblayout"))
 
 -- Move focus with mainMod + vim keys
 hl.bind(mainMod .. " + H",  hl.dsp.focus({ direction = "left" }))
@@ -60,7 +64,8 @@ hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up"}))
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ direction = "right"}))
 
 
-local toggleFullscreen = hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen("fullscreen", toggle))
+--local toggleFullscreen = hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen("fullscreen", toggle))
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen("fullscreen, toggle"))
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]

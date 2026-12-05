@@ -1,3 +1,4 @@
+require("colors")
 require("conf/input")
 require("conf/binds")
 require("conf/startup")
